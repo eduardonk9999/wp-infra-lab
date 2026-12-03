@@ -1,0 +1,13 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wp
+      MYSQL_PASSWORD: wp_senha
+      MYSQL_ROOT_PASSWORD: root_senha
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
