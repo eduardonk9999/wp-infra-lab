@@ -34,7 +34,7 @@ wp core install \
 	--url="http://localhost:${WEB_PORT}" \
 	--title="zeroday" \
 	--admin_user="admin" \
-	--admin_password="zeroday@local" \
+	--admin_password="$WP_ADMIN_PASSWORD" \
 	--admin_email="admin@zeroday.local" \
 	--skip-email
 
@@ -126,4 +126,4 @@ criar_post "CISA fictícia adiciona novas entradas ao catálogo de vulnerabilida
 echo
 echo "==> Pronto!"
 echo "    Site:  http://localhost:${WEB_PORT}"
-echo "    Admin: http://localhost:${WEB_PORT}/wp-admin (admin / zeroday@local)"
+echo "    Admin: http://localhost:${WEB_PORT}/wp-admin (usuário admin, senha no .env)"

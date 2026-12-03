@@ -15,8 +15,7 @@ O script sobe os containers, instala o WordPress via wp-cli, ativa o tema
 está instalado, só sobe os containers.
 
 - Site: http://localhost:8098
-- Admin: http://localhost:8098/wp-admin — usuário `admin`, senha `zeroday@local`
-  (lab local; trocar se expor a porta)
+- Admin: http://localhost:8098/wp-admin — usuário `admin`, senha definida em `WP_ADMIN_PASSWORD` no `.env`
 
 ## Estrutura
 
