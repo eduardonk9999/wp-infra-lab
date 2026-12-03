@@ -1,0 +1,26 @@
+# segredos
+.env
+**/.env
+
+# ambiente python do bot
+.venv/
+__pycache__/
+
+# estado local do bot
+bot/state.json
+
+# WordPress: versiona só o nosso tema; o core vem da imagem oficial
+www/*
+!www/wp-content/
+www/wp-content/*
+!www/wp-content/themes/
+www/wp-content/themes/*
+!www/wp-content/themes/zeroday/
+
+# terraform (estágio 2)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+.DS_Store
