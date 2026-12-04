@@ -64,7 +64,7 @@ docker compose run --rm wpcli wp option update zeroday_adsense_client "ca-pub-XX
 (opcional: `zeroday_adsense_slot_home|infeed|single`). Em produção, publicar
 também o `ads.txt` na raiz do domínio.
 
-## SEO
+## SEO...
 
 No tema (`inc/seo.php`): meta description, Open Graph/Twitter cards, JSON-LD
 (NewsArticle no single, WebSite+SearchAction na home), feed links. O core já
